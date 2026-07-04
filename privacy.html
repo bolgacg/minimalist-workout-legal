@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Minimalist Workout</title>
+<style>
+  :root{
+    --paper:#e7e3da;
+    --paper-2:#efece4;
+    --ink:#26241f;
+    --ink-soft:#4a463d;
+    --ink-faint:#6b665b;
+    --hair:#c9c3b5;
+    --green:#22c55e;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  .wrap{
+    max-width:680px;
+    margin:0 auto;
+    padding:72px 28px 120px;
+  }
+  .eyebrow{
+    font-size:12px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--ink-faint);
+    font-weight:600;
+    margin:0 0 18px;
+  }
+  .eyebrow .dot{
+    display:inline-block;
+    width:7px;height:7px;
+    border-radius:50%;
+    background:var(--green);
+    margin-right:9px;
+    vertical-align:middle;
+    position:relative;top:-1px;
+  }
+  h1{
+    font-size:clamp(30px,7vw,42px);
+    line-height:1.08;
+    letter-spacing:-.02em;
+    font-weight:700;
+    margin:0 0 14px;
+  }
+  .lede{
+    font-size:18px;
+    color:var(--ink-soft);
+    margin:0 0 10px;
+    max-width:56ch;
+  }
+  .meta{
+    font-size:13px;
+    color:var(--ink-faint);
+    letter-spacing:.02em;
+    margin:22px 0 0;
+  }
+  hr.rule{
+    border:0;
+    border-top:1px solid var(--hair);
+    margin:44px 0;
+  }
+  h2{
+    font-size:13px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--ink-faint);
+    font-weight:600;
+    margin:0 0 14px;
+  }
+  section{margin:0 0 40px}
+  p{margin:0 0 16px}
+  p:last-child{margin-bottom:0}
+  strong{color:var(--ink);font-weight:650}
+  a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--green);padding-bottom:1px}
+  a:hover{background:rgba(34,197,94,.12)}
+  ul{margin:0 0 16px;padding:0 0 0 4px;list-style:none}
+  li{
+    position:relative;
+    padding-left:22px;
+    margin:0 0 11px;
+  }
+  li::before{
+    content:"";
+    position:absolute;
+    left:2px;top:.72em;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:var(--ink-faint);
+  }
+  .callout{
+    background:var(--paper-2);
+    border:1px solid var(--hair);
+    border-left:3px solid var(--green);
+    border-radius:8px;
+    padding:18px 20px;
+    margin:0 0 16px;
+  }
+  .callout p:last-child{margin-bottom:0}
+  .footer{
+    margin-top:56px;
+    padding-top:26px;
+    border-top:1px solid var(--hair);
+    font-size:13px;
+    color:var(--ink-faint);
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 18px;
+    justify-content:space-between;
+  }
+  .footer a{border-bottom-color:var(--hair)}
+  @media (max-width:520px){
+    body{font-size:16px}
+    .wrap{padding:52px 22px 90px}
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow"><span class="dot"></span>Minimalist Workout · Privacy</p>
+    <h1>Privacy Policy</h1>
+    <p class="lede">Minimalist Workout is a private, offline workout log. Your training data lives on your device and nowhere else.</p>
+    <p class="meta">Effective 3 July 2026 · Developer: Bolgac Gulen</p>
+
+    <hr class="rule">
+
+    <section>
+      <h2>The short version</h2>
+      <div class="callout">
+        <p>There is no account, no login, no server, and no cloud sync. Everything you log stays in a database on your phone. The app does not collect, transmit, sell, or share your workout data. The only data that ever leaves your device is anonymous crash diagnostics (so we can fix bugs) and anything you deliberately choose to share.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>What data the app stores</h2>
+      <p>Everything you create in the app — workouts, exercises, sets, weights, reps, notes, templates, blocks, and imported activities — is saved <strong>locally on your device</strong> in an on-device SQLite database.</p>
+      <ul>
+        <li>No account is required and none is created.</li>
+        <li>No server receives your data; the app has no backend.</li>
+        <li>There is no cloud backup or cross-device sync built into the app.</li>
+        <li>Your data is only as portable as your device — see <em>Deleting your data</em> below.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Crash and error diagnostics</h2>
+      <p>To keep the app stable, we use <strong>Sentry</strong> to capture automatic crash and error reports. When the app crashes or hits an unexpected error, Sentry sends a diagnostic report that contains technical information such as:</p>
+      <ul>
+        <li>The error message and stack trace (where in the code the problem occurred).</li>
+        <li>Your device model and operating-system version.</li>
+        <li>The app version and build.</li>
+      </ul>
+      <p>These reports <strong>do not include your workout content</strong> — no exercises, weights, reps, notes, photos, or imported files. Sentry processes this diagnostic data in the <strong>European Union (EU region)</strong> on our behalf, solely to diagnose and fix problems. It is not used for advertising or profiling.</p>
+    </section>
+
+    <section>
+      <h2>Photo library access</h2>
+      <p>The app can ask for access to your photo library for two optional reasons only:</p>
+      <ul>
+        <li>To let you pick a background image for a workout <strong>share card</strong>.</li>
+        <li>To <strong>save</strong> a share image you create back to your photos.</li>
+      </ul>
+      <p>Photos you pick are used on-device to compose the image. Nothing is uploaded. If you never use the share feature, the app never needs your photos.</p>
+    </section>
+
+    <section>
+      <h2>Importing activity files</h2>
+      <p>You can optionally import <strong>GPX or TCX</strong> activity files (for example, a run recorded by another app) by choosing a file yourself. The app reads the file you select and stores the activity locally alongside your other data. These files are processed entirely on your device and are not transmitted anywhere.</p>
+    </section>
+
+    <section>
+      <h2>Sharing is always your choice</h2>
+      <p>Your data never leaves your device except through a share <strong>you explicitly initiate</strong> — for example, saving or sending a workout share card. When you do, you decide where it goes (Messages, a social app, your photo library, and so on). We don't see it, and we don't keep a copy.</p>
+    </section>
+
+    <section>
+      <h2>No analytics, ads, or tracking</h2>
+      <p>The app contains no advertising, no analytics SDKs, and no third-party tracking. We do not build a profile of you, and we do not sell or rent any data to anyone. On the App Store, the app's privacy disclosure is <strong>&ldquo;Data Not Collected&rdquo;</strong>, with the sole exception of the crash diagnostics described above.</p>
+    </section>
+
+    <section>
+      <h2>Children's privacy</h2>
+      <p>The app does not collect personal information from anyone, including children. Because there is no account and no data collection, no personal data about children is gathered or stored on our systems. If you are a parent or guardian and have questions, contact us at the email below.</p>
+    </section>
+
+    <section>
+      <h2>Deleting your data</h2>
+      <p>Because your data lives on your device, you are always in control of it:</p>
+      <ul>
+        <li><strong>Uninstall the app</strong> to remove its on-device database and all workout data with it.</li>
+        <li>Use the in-app option to <strong>clear your data</strong> where available, to reset the app without uninstalling.</li>
+      </ul>
+      <p>Crash diagnostics already sent to Sentry are retained only as long as needed to investigate issues and are then discarded. To request deletion of any diagnostics associated with your device, email us.</p>
+    </section>
+
+    <section>
+      <h2>Changes to this policy</h2>
+      <p>If this policy changes, we'll update the effective date at the top and post the revised version at this URL. Material changes will be reflected here before they take effect.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about privacy? Email <a href="mailto:bolgacg1@gmail.com">bolgacg1@gmail.com</a> and we'll get back to you.</p>
+    </section>
+
+    <div class="footer">
+      <span>Minimalist Workout — © 2026 Bolgac Gulen</span>
+      <span><a href="support.html">Support</a> · <a href="index.html">Legal home</a></span>
+    </div>
+  </main>
+</body>
+</html>
